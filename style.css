@@ -1,0 +1,18 @@
+
+
+table {
+    background-color: blueviolet;
+    font-size:14px;
+    font-family:'Times new Roman',Times,serif;
+    text-align: center;
+    margin: auto;
+}
+th,td{
+    border:1px,solid,black;
+}
+.even{
+    background-color: cadetblue;
+}
+.odd{
+    background-color: chocolate;
+}
